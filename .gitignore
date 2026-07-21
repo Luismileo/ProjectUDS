@@ -1,0 +1,24 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Archivos del sistema operativo (Tu Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de Sockets (Por si alguien lo crea localmente por error)
+*.sock
+*.socket
+
+# Archivos de editores de código (Opcional pero recomendado)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# Archivos de entorno y logs
+.env
+*.log

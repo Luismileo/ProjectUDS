@@ -1,0 +1,5 @@
+{
+  "name": "uds-ipc-project",
+  "type": "module",
+  "description": "Proyecto de Sockets de Dominio Unix"
+}
