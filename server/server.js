@@ -6,14 +6,14 @@ import { SOCKET_PATH } from '../shared/config.js';
 
 let server;
 
-function cleanupSocketFile() {
+const cleanupSocketFile = () => {
     if (existsSync(SOCKET_PATH)) {
         console.log(`[server] Eliminando archivo de socket residual: ${SOCKET_PATH}`);
         unlinkSync(SOCKET_PATH);
     }
 }
 
-function shutdown(signal) {
+const shutdown = (signal) => {
     console.log(`\n[server] Senal recibida: ${signal}. Iniciando apagado graceful...`);
 
     server.close(() => {

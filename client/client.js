@@ -56,7 +56,7 @@ client.on('end', () => {
 });
 
 // Función centralizada para un cierre limpio (Gestión de Cierre de Conexión)
-function disconnect() {
+const disconnect = () => {
     console.log('[i] Cerrando el cliente y liberando recursos...');
     client.end();
     consoleInterface.close();
